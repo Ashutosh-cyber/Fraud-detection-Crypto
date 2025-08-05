@@ -1,0 +1,36 @@
+{
+  "model_specific": {
+    "local_feature_1": "0.07141513",
+    "local_feature_2": "0.04370843",
+    "local_feature_3": "0.071017705",
+    "aggregated_feature_1": "0.04260533",
+    "aggregated_feature_2": "0.054747045",
+    "aggregated_feature_3": "0.07154551",
+    "temporal_feature_1": "0.07390614",
+    "temporal_feature_2": "0.051996753",
+    "temporal_feature_3": "0.069376625",
+    "graph_feature_1": "0.06077953",
+    "graph_feature_2": "0.05985808",
+    "graph_feature_3": "0.08206935",
+    "behavioral_feature_1": "0.09336584",
+    "behavioral_feature_2": "0.08177288",
+    "behavioral_feature_3": "0.07183566"
+  },
+  "permutation": {
+    "local_feature_1": 0.01020000000000001,
+    "local_feature_2": 0.01040000000000001,
+    "local_feature_3": 0.013800000000000012,
+    "aggregated_feature_1": 0.004600000000000004,
+    "aggregated_feature_2": 0.013800000000000012,
+    "aggregated_feature_3": 0.015600000000000013,
+    "temporal_feature_1": 0.019200000000000016,
+    "temporal_feature_2": 0.013200000000000012,
+    "temporal_feature_3": 0.017200000000000014,
+    "graph_feature_1": 0.009400000000000009,
+    "graph_feature_2": 0.006600000000000006,
+    "graph_feature_3": 0.012400000000000012,
+    "behavioral_feature_1": 0.017400000000000016,
+    "behavioral_feature_2": 0.0012000000000000233,
+    "behavioral_feature_3": 0.01100000000000001
+  }
+}
